@@ -6,17 +6,20 @@ Please don't open a public issue.
 
 - **The agent:** use "Report a vulnerability" on the
   [agent's Security tab](https://github.com/busybody-dev/agent/security).
-- **The hosted hub, or anything else:** email security@busybody.dev.
+- **The hosted hub, or anything else:** please contact us directly.
 
 Tell us what you found, how to reproduce it, and which version you used.
-We take security seriously, and we'll tell you when it's fixed.
-We're happy to credit you if you'd like.
+We read every report, and we'll tell you when it's fixed. We're happy to
+credit you if you'd like.
 
 ## Testing rules
 
-- Test only against your own Busybody account and your own agents or an account you got permission to test from its owner.
-- Don't access other customers' data, and don't disrupt the service.
-- If you follow these rules, we will thank you rather than take legal action against you.
+- Test only your own Busybody account and agents, or ones whose owner has
+  given you permission.
+- Don't access other customers' data without their permission, and don't
+  disrupt the service.
+- If you act in good faith and follow these rules, we'll thank you rather
+  than take legal action against you.
 
 ## Supported versions
 
