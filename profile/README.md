@@ -6,8 +6,6 @@ Busybody puts decoys in your network that nothing legitimate should ever
 touch. When something does, you hear about it. You run a small open-source
 agent, and we run the hub that stores hits, groups them and sends the alerts.
 
-The hub is coming soon.
-
 - **[agent](https://github.com/busybody-dev/agent)**: the honeypot agent you run.
   Read exactly what it does and what it sends. Licensed under Apache-2.0.
 
