@@ -17,7 +17,9 @@ community files. It's all Markdown, with nothing to build or test.
 - Use full `https://github.com/busybody-dev/...` links, not relative ones, and
   name the repository instead of writing "this repository".
 - Only mention channels, sites and features that people can use today. Ask
-  before adding an email address, a forum, a status page or a response time.
+  before adding a new email address, a forum, a status page or a response time.
+- Use `security@busybody.dev` for security reports only, and
+  `support@busybody.dev` for everything else.
 - Never send security reports to a public issue.
 - `CODE_OF_CONDUCT.md` is Contributor Covenant 2.1. Change only how to report a
   problem, and leave the rest of the text as it is.
