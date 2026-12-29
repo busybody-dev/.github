@@ -18,8 +18,9 @@ community files. It's all Markdown, with nothing to build or test.
   name the repository instead of writing "this repository".
 - Only mention channels, sites and features that people can use today. Ask
   before adding a new email address, a forum, a status page or a response time.
-- Use `security@busybody.dev` for security reports only, and
-  `support@busybody.dev` for everything else.
+- Use `security@busybody.dev` only for security reports. Use
+  `support@busybody.dev` only for help with the hub, or for things too private
+  for an issue. Code of conduct reports go through GitHub's "Report content".
 - Never send security reports to a public issue.
 - `CODE_OF_CONDUCT.md` is Contributor Covenant 2.1. Change only how to report a
   problem, and leave the rest of the text as it is.
