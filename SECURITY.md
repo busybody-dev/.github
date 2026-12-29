@@ -6,8 +6,9 @@ Please don't open a public issue.
 
 - **The agent:** use "Report a vulnerability" on the
   [agent's Security tab](https://github.com/busybody-dev/agent/security).
-- **The hosted hub, or anything else:** use "Report a vulnerability" on
-  [our .github repository's Security tab](https://github.com/busybody-dev/.github/security).
+- **The hosted hub, or anything else:** email
+  [security@busybody.dev](mailto:security@busybody.dev). This works for the
+  agent too, if you'd rather not use GitHub.
 
 Tell us what you found, how to reproduce it, and which version you used.
 We read every report, and we'll tell you when it's fixed. We're happy to
